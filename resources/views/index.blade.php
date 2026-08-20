@@ -108,7 +108,7 @@
                     <div class="profile-card-wrapper position-relative d-inline-block">
                         <div class="profile-card-glow"></div>
                         <div class="glass-card p-3 rounded-5 border-glow text-center position-relative z-1">
-                            <img src="{{ asset('assets/shayan-ali.png') }}" alt="Shayan Ali - Full Stack Developer"
+                            <img src="{{ asset('assets/shayan-ali.jpg') }}" alt="Shayan Ali - Full Stack Developer"
                                 class="img-fluid rounded-4 profile-img mb-3 shadow-2xl">
                             <h4 class="fw-extrabold mb-1 text-white">Shayan Ali</h4>
                             <p class="text-primary-cool fs-7 fw-semibold mb-2">Backend & Cross-Platform Engineer</p>
