@@ -410,8 +410,8 @@
                             </div>
                             <div>
                                 <span class="fs-8 text-cool-slate d-block">Request a Consultation</span>
-                                <a href="mailto:khangalib5191@gmail.com"
-                                    class="text-white text-decoration-none fw-semibold">khangalib5191@gmail.com</a>
+                                <a href="shayangutum@gmail.com"
+                                    class="text-white text-decoration-none fw-semibold">shayangutum@gmail.com</a>
                             </div>
                         </div>
                         <div class="d-flex align-items-center gap-3">
@@ -427,7 +427,7 @@
                     </div>
 
                     <div class="d-flex gap-3 fs-5 justify-content-center justify-content-lg-start">
-                        <a href="{{'https://github.com/khangalib5191-lab'}}" target="_blank"
+                        <a href="{{'https://github.com/shayangutum-cell'}}" target="_blank"
                             class="icon-box-sm bg-dark-subtle text-cool-slate border border-slate rounded-circle hover-glow"><i
                                 class="fa-brands fa-github fs-6"></i></a>
                         <a href="#" target="_blank"
